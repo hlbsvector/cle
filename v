@@ -1,0 +1,1 @@
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIF4nIabFHHRWPqgCclyAGtZ9sIc9TeWLii8ElL9OzXUU hugo-macbookpro-vps
