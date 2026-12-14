@@ -1,0 +1,1 @@
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIF/4r6IjdeHQnCFpTvxt0ZnQa9mXa93a6R/cxOXcf1Cv hugo@openclaw
